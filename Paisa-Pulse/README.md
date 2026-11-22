@@ -1,4 +1,4 @@
-# Paisa Pulse
+#WALLET PULSE
 
 A privacy-first personal finance dashboard built with React, Vite and Recharts.
 
