@@ -11,6 +11,10 @@ A privacy-first personal finance dashboard built with React, Vite and Recharts.
 - Category budgets with progress indicators
 - Spending insights and budget alerts
 - CSV import and export
+- Bank accounts tab: add, edit and delete accounts (only last 4 digits stored) with combined balance
+- UPI transaction log: sent/received, UPI app, linked account, status, reference no., search and filters; successful payments update the linked balance
+- Auto Capture: permission-gated UPI alert detection from text you paste, share (installable PWA share target) or copy; review queue, duplicate protection, one-tap logging to history and balances
+- Bank Status: import an e-passbook CSV per account, reconcile it against the tracker (matched, missing, not in passbook), and see In sync / Mismatch / Stale status
 - Local browser storage; no bank connection or API key required
 - Responsive layout, purple glow, animated intro and cursor-following light
 
